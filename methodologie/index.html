@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Romain Magnin">
+<title>Méthode et hypothèses</title>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#contenu" data-k="skip">Aller au contenu</a>
+<div class="svc"><div class="wrap"><span data-k="banner">Concept indépendant. Hypothèses à mesurer. Aucune décision de droit.</span>
+<span class="langs" id="langs"><button type="button" data-l="fr">FR</button><button type="button" data-l="de">DE</button></span></div></div>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><b data-k="brand">AVS · AI</b><span data-k="brand.sub">Valais et Vaud</span></a>
+<nav class="tabs"><a class="" href="../index.html"><span class="num">1</span><span data-k="nav.vision">Vision</span></a><a class="" href="../identifier/index.html"><span class="num">2</span><span data-k="nav.identify">Identifier</span></a><a class="" href="../priorisation/index.html"><span class="num">3</span><span data-k="nav.prio">Priorisation</span></a><a class="" href="../outils/index.html"><span class="num">4</span><span data-k="nav.sim">Simulateur</span></a><a class="" href="../pilotage/index.html"><span class="num">5</span><span data-k="nav.dash">Pilotage</span></a><a class="" href="../agir/index.html"><span class="num">6</span><span data-k="nav.act">Agir</span></a><a class="" href="../accompagner/index.html"><span class="num">7</span><span data-k="nav.acc">Accompagner</span></a><a class="" href="../processus/index.html"><span class="num">8</span><span data-k="nav.proc">Processus</span></a><a class="" href="../cas-usage/index.html"><span class="num">9</span><span data-k="nav.cases">Cas d&#x27;usage</span></a><a class="on" href="../methodologie/index.html"><span class="num">10</span><span data-k="nav.method">Méthode</span></a></nav>
+</div></header>
+<main id="contenu">
+<section class="hero"><div class="wrap prose">
+<h1 data-k="method.h">Méthode et hypothèses</h1>
+<p class="lead" data-k="m.lead">Même modèle pour les 14 cas. L&#x27;impact et la faisabilité vont de 1 à 5. Le score croise les deux, puis retire une pénalité si le risque est moyen ou élevé. Les seuils des quadrants sont à 3.</p>
+<h2 data-k="h.methodpage">Comment les cas sont notés</h2>
+<p data-k="m.i1">I1, le gain, n&#x27;est pas saisi à la main. Il vient du gain annuel du scénario moyen, après réalisation : moins de 40 000 francs donne 1, puis 2, 3, 4 et 5 aux seuils de 40 000, 120 000, 250 000 et 500 000 francs. Ces seuils sont adaptés à l&#x27;échelle de deux cantons.</p>
+<p data-k="m.axes">I2 qualité du dossier. I3 expérience des personnes. I4 réadaptation et tenue des délais d&#x27;instruction. I5 alignement avec la réadaptation avant la rente, avec les services en ligne existants et avec la protection des données. F1 faisabilité technique. F2 données disponibles. F3 organisation. F4 droit et protection des données. F5 coût et délai. F4 vaut 1 lorsque le cas touche un projet de décision ou un contenu clinique.</p>
+<p data-k="m.risk">Pénalité de risque : 0 si faible, 0,25 si moyen, 0,5 si élevé, retirée de la faisabilité. La confiance (élevée 1, moyenne 0,8, faible 0,6) est affichée et n&#x27;abaisse pas I1 dans ce réglage.</p>
+<h2 data-k="h.num">Une couche partagée, à vérifier</h2>
+<p data-k="m.money">Le coût horaire de 76 francs est dérivé : charges de personnel CCCVs 2025, 22 273 119 francs, divisées par 175 équivalents plein temps, puis par 1 680 heures. 1 680 heures est une convention du modèle, pas un chiffre publié. La CCVD peut avoir un coût différent. 65 % du temps gagné est traité comme libéré, le reste comme réabsorbé. 30 % du gain de capacité est traité comme une économie budgétaire, le reste comme du temps rendu au dossier. Le temps employeur n&#x27;est pas converti en francs.</p>
+<p data-k="formula">Heures = volume × part éligible × adoption × minutes / 60. Gain des institutions = heures × 76 CHF/h × 0,65, pour le temps interne seulement. Le temps employeur reste en heures.</p>
+<p data-k="m.cost">Les coûts décrivent une seule couche pour deux caisses et deux offices. Les quatorze cas sont des réglages de cette couche, pas quatorze constructions. Le scénario prudent retient les coûts hauts et les minutes basses. Le scénario ambitieux retient les coûts bas et les minutes hautes. Aucune majoration n&#x27;est ajoutée par-dessus. L&#x27;actualisation est de 3 % par an, repère du Green Book britannique pour les années 1 à 30, pas un taux des caisses. La montée en charge est de 25 %, 55 %, 80 %, puis 100 % les deux dernières années. L&#x27;essai de dix semaines est inclus dans le coût initial.</p>
+<div id="costDetail"></div>
+<p data-k="be.how">Minutes pour couvrir le coût annuel : coût annuel ÷ (opérations assistées × taux horaire × part libérée) × 60. Les opérations sont les cas de temps interne : volume × part × adoption. Minutes pour une valeur actuelle nulle sur cinq ans : minutes du modèle × coût actualisé ÷ gain actualisé. Le temps employeur reste en heures.</p>
+<p data-k="m.overlap">UC-01 et UC-14 portent sur le même volume. Les minutes diffèrent. Les retenir ensemble compte une partie du temps deux fois. Le simulateur permet d&#x27;en retirer un. UC-04 et UC-05 sont des heures employeur.</p>
+<h2 data-k="legal">Base juridique</h2>
+<p data-k="m.law">Délai ferme cité : l&#x27;art. 1 quater al. 1 RAI, 30 jours pour déterminer si une intervention précoce est indiquée. L&#x27;art. 17 RAI porte sur la durée de l&#x27;indemnité journalière pendant l&#x27;instruction : il n&#x27;est pas utilisé comme un délai de dossier. Le dépôt d&#x27;une rente AVS n&#x27;a pas, ici, de délai unique affirmé. La fin janvier du décompte employeur se confirme dans l&#x27;instruction de chaque caisse.</p>
+<h2 data-k="h.sources">Sources</h2>
+<ul class="srclist"><li><a href="https://www.avsvalais.ch/fr/Portrait/Caisse-de-Compensation/Rapports-de-gestion/Rapports-de-gestion.html">CCCVs, page des rapports de gestion — CCCVs, Seite der Geschäftsberichte</a></li><li><a href="https://www.avsvalais.ch/Htdocs/Files/v/6522.pdf/CCCVs_Rapport_2025_FR_V6.pdf?download=1">CCCVs, rapport 2025 (PDF) — CCCVs, Bericht 2025 (PDF)</a></li><li><a href="https://www.avsvalais.ch/fr/Services/E-Business/E-Business-pour-les-employeurs.html">CCCVs, e-Business pour les employeurs — CCCVs, e-Business für Arbeitgebende</a></li><li><a href="https://rapportannuel.aivs.ch/">Office cantonal AI du Valais, rapport annuel — Kantonale IV-Stelle Wallis, Jahresbericht</a></li><li><a href="https://rapportannuel.aivs.ch/app/ar-pdf/rapportannuel-2025-fr.pdf">Office cantonal AI du Valais, rapport 2025 (PDF) — Kantonale IV-Stelle Wallis, Bericht 2025 (PDF)</a></li><li><a href="https://www.aivs.ch/">Office cantonal AI du Valais — Kantonale IV-Stelle Wallis</a></li><li><a href="https://www.caisseavsvaud.ch/fr/Portrait/Rapports-de-gestion/Rapports-de-gestion.html">CCVD, page des rapports de gestion — CCVD, Seite der Geschäftsberichte</a></li><li><a href="https://www.caisseavsvaud.ch/fr/Services/Services-en-ligne/Portail-votreAVSVaud/Portail-votreAVSVaud.html">CCVD, votreAVSVaud — CCVD, votreAVSVaud</a></li><li><a href="https://www.caisseavsvaud.ch/">CCVD, accueil — CCVD, Einstieg</a></li><li><a href="https://aivd.ch/2026/05/18/ra-2025/">Office AI pour le canton de Vaud, rapport 2025 — IV-Stelle für den Kanton Waadt, Bericht 2025</a></li><li><a href="https://www.aivd.ch/">Office AI pour le canton de Vaud — IV-Stelle für den Kanton Waadt</a></li><li><a href="https://www.fedlex.admin.ch/eli/cc/1959/827_857_845/fr">LAI — IVG</a></li><li><a href="https://www.fedlex.admin.ch/eli/cc/1961/29_29_29/fr">RAI — IVV</a></li><li><a href="https://www.fedlex.admin.ch/eli/cc/2022/491/fr">LPD — DSG</a></li><li><a href="https://www.fedlex.admin.ch/eli/cc/2002/510/fr">LPGA — ATSG</a></li><li><a href="https://www.fedlex.admin.ch/eli/cc/63/837_843_843/fr">LAVS — AHVG</a></li><li><a href="https://www.fedlex.admin.ch/eli/cc/2005/466/fr">LAPG — EOG</a></li><li><a href="https://www.fedlex.admin.ch/eli/cc/2007/804/fr">LPC — ELG</a></li><li><a href="https://www.fedlex.admin.ch/eli/cc/1938/1008_1008_1008/fr">Code pénal, secret de fonction et secret médical — Strafgesetzbuch, Amtsgeheimnis und Arztgeheimnis</a></li><li><a href="https://www.bsv.admin.ch/fr/detection-intervention-precoces">OFAS, détection et intervention précoces — BSV, Früherfassung und Frühintervention</a></li></ul>
+<p class="btnrow"><a class="btn ghost" href="../modele-financier.xlsx"><span data-k="xlsx.btn">Télécharger le tableur</span></a></p><p class="small"><span data-k="xlsx.note">Le fichier reprend les paramètres, les trois scénarios, les postes, les flux sur cinq ans et les quatorze cas. Mêmes hypothèses que ces pages.</span></p>
+<p class="nextstep"><a href="../index.html"><span data-k="next">Étape suivante</span><span data-k="nav.vision">Vision</span></a></p>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p data-k="foot.who">Romain Magnin, en son nom propre.</p>
+<p><span data-k="foot.contact">Contact</span> · <a href="mailto:romain.magnin@gmail.com">romain.magnin@gmail.com</a> · <a href="https://www.linkedin.com/in/romainmagnin/">LinkedIn</a></p>
+<p class="small" data-k="foot.date">Document du 17 décembre 2026. Chiffres publics consultés à cette date.</p>
+<details class="gloss" id="gloss"></details>
+</div></footer>
+<script src="../assets/data.js"></script>
+<script src="../assets/engine.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
